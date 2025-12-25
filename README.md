@@ -1,16 +1,72 @@
-# project
+# 🎮 Tic Tac Toe – Flutter Game
 
-A new Flutter project.
+A modern and interactive **Tic Tac Toe game** built using **Flutter**, featuring a clean UI, smooth animations, and a custom splash screen. Designed with a game-first approach to deliver a fun and engaging experience.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📥 Download APK
+You can download the **latest APK** from the **GitHub Releases** section:
 
-A few resources to get you started if this is your first Flutter project:
+👉 **Go to:** `Releases` → Download `app-release.apk`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This APK can be installed directly on any Android device  
+(Enable **Install unknown apps** in settings if required).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ✨ Features
+- 🎯 Classic Tic Tac Toe gameplay (X vs O)
+- 🌈 Modern gradient-based UI
+- 🚀 Custom splash screen with smooth transition
+- 🔁 Restart game functionality
+- 🏆 Game Over dialog with winner highlight
+- 🎨 Carefully selected colors & typography for gaming feel
+- 📱 Responsive layout for all screen sizes
+- ⚡ Fast, lightweight, and smooth performance
+
+---
+
+## 🛠️ Tech Stack
+- Flutter
+- Dart
+- Material & Cupertino Widgets
+- Google Fonts
+
+---
+## 🎨 Design Highlights
+
+- Dark gaming theme
+
+- High-contrast UI for better readability
+
+- Smooth gradient transitions
+
+- Clean and minimal game layout
+
+
+## 🙌 Credits
+
+- Crafted with ❤️ by Shivam
+
+---
+
+## 📜 License
+
+- This project is open-source and free to use for learning and practice.
+
+---
+
+# ⭐ Support
+
+## If you like this project:
+
+- ⭐ Star the repository
+
+- 🍴 Fork it
+
+- 📤 Share it
+
+---
+
+
+# Happy Coding! 🚀
